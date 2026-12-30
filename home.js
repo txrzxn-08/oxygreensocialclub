@@ -4,6 +4,7 @@ let es=false
 function translate(next){
  es=next
  document.documentElement.lang=es?'es':'en'
+ document.title=es?'Oxygreen Marbella · Club Social':'Oxygreen Marbella · Social Club'
  lang.querySelector('span').textContent=es?'ES':'EN'
  lang.ariaLabel=es?'English':'Español'
  all('[data-es]').forEach(el=>{
