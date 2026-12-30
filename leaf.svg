@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 260" fill="#fff" stroke="none" role="img" aria-label="Oxygreen Social Club">
+<defs>
+<path id="half" fill-rule="evenodd" d="M160 2C123 43 118 92 133 139Q96 84 35 73Q47 140 98 174Q57 163 18 184Q47 219 103 220Q82 231 69 248Q113 256 156 224V256H160V214Q131 233 89 238Q107 224 151 212Q77 217 40 188Q75 177 153 207Q77 156 55 94Q104 112 155 201Q122 80 160 25Z"/>
+</defs>
+<use href="#half"/><use href="#half" transform="translate(320 0) scale(-1 1)"/>
+</svg>

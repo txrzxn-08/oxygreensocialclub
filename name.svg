@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 265 320 46" fill="url(#tone)" stroke="none" role="img" aria-label="Oxygreen Social Club">
+<defs><linearGradient id="tone" gradientUnits="userSpaceOnUse" x2="320"><stop stop-color="#87bdff"/><stop offset=".48" stop-color="#fff"/><stop offset="1" stop-color="#cd97ff"/></linearGradient>
+<path id="half" fill-rule="evenodd" d="M160 2C123 43 118 92 133 139Q96 84 35 73Q47 140 98 174Q57 163 18 184Q47 219 103 220Q82 231 69 248Q113 256 156 224V256H160V214Q131 233 89 238Q107 224 151 212Q77 217 40 188Q75 177 153 207Q77 156 55 94Q104 112 155 201Q122 80 160 25Z"/>
+</defs>
+<use href="#half"/><use href="#half" transform="translate(320 0) scale(-1 1)"/>
+<path fill-rule="evenodd" d="M22 266a21.5 22 0 1 0 0 44 21.5 22 0 1 0 0-44M22 274.4a12.3 13.6 0 1 0 0 27.2 12.3 13.6 0 1 0 0-27.2"/>
+<path d="M44 267H55L63 280L71 267H82L69 287.5L83 309H72L63 295L54 309H43L57 287.5Z M83 267H94L104 284L114 267H124L108.5 293V309H99V293Z M162 272L156 279Q152 274 145 274C128 274 128 302 145 302Q151 302 154 299V293H144V285H163V303Q156 310 145 310C115 310 116 266 145 266Q156 266 162 272Z"/>
+<path fill-rule="evenodd" d="M170 267H188C208 267 209 289 197 294L207 309H196L187 296H179V309H170ZM179 275V288H188C197 288 197 275 188 275Z"/>
+<path id="e" d="M211 267H242V275H220V284H240V292H220V301H243V309H211Z"/>
+<use href="#e" x="38"/>
+<path d="M286 309V267H294L311 292V267H320V309H312L295 284V309Z"/>
+</svg>

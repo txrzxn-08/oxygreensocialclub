@@ -1,0 +1,81 @@
+body{background:radial-gradient(ellipse at 95% 40%,#181034,transparent 36%),radial-gradient(ellipse at 0 73%,#0a1435,transparent 40%),#050611}
+header{z-index:20}
+#home{overflow:hidden;isolation:isolate}
+.atmos,.atmos canvas,.atmos i{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.atmos{z-index:-1}
+.atmos i{background:url(neon1.webp) left bottom/100% 135% no-repeat;clip-path:inset(0 55% 0 0);transform-origin:0 74%;animation:breeze 9s ease-in-out infinite alternate;filter:brightness(1.75) saturate(1.35);opacity:.84}
+.atmos i+i{clip-path:inset(0 0 0 55%);transform-origin:100% 65%;animation:drift 7s ease-in-out infinite alternate;filter:brightness(1.85) hue-rotate(27deg)}
+@keyframes breeze{to{transform:rotate(3deg) scale(1.055)}}
+@keyframes drift{to{transform:rotate(-4deg) scale(1.04)}}
+@keyframes arrive{from{opacity:0;translate:0 16px;filter:blur(7px)}}
+.hero>*{animation:arrive .85s both}
+.hero .leaf{animation:arrive .7s both,pulse 4s infinite alternate}
+.hero h1{animation-delay:.1s}.hero h2{animation-delay:.21s}.hero p{animation-delay:.29s}.hero .actions{animation-delay:.35s}
+.hero h2{font-weight:700;letter-spacing:-.06em;line-height:1.12}
+h1 img{filter:drop-shadow(-12px 0 26px #2469ff92) drop-shadow(12px 0 28px #973aff82)}
+.pause .atmos i,.pause .leaf{animation-play-state:paused}
+.time,.local,.controls{font-size:13px;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:#cfcee8}
+.time{position:absolute;bottom:calc(3.5svh + 12px);left:5%}
+.local{margin:22px 0}
+.status:not(:empty){margin-left:10px}
+.status.open{color:#8eebc7}
+#motion,#chat,.controls button,.escape{height:42px;width:42px;border-radius:50%;border:1px solid #ffffff50;background:#090a21ac;backdrop-filter:blur(10px)}
+#motion{position:absolute;bottom:3.5svh;right:5%;font-weight:700}
+#chat{position:fixed;bottom:22px;right:22px;z-index:4;background:linear-gradient(130deg,#3660fb,#8727c6);box-shadow:0 6px 24px #4421ab66;width:52px;height:52px}
+body:has(#home:hover) #chat,body.at-top #chat{visibility:hidden;opacity:0}
+.btn{position:relative;overflow:hidden}
+.btn:before,.pass:after{content:'';position:absolute;inset:0;pointer-events:none}
+.btn:before{background:linear-gradient(115deg,transparent 30%,#ffffff35,transparent 70%);translate:-100%;transition:translate .65s}
+.btn:hover:before{translate:100%}
+main>.wrap{padding-block:clamp(72px,8vw,130px)}
+main>.wrap h2{font-size:clamp(40px,4.7vw,72px);line-height:1.03}
+.pass{position:relative;display:flex;justify-content:space-between;text-align:left;background:linear-gradient(125deg,#0b1842aa,#160c35cd),url(night.webp) center/cover;padding:7%;aspect-ratio:1.75;overflow:hidden;transition:transform .16s ease-out;box-shadow:0 20px 70px #462d9c33;touch-action:pan-y}
+.pass div{display:grid;justify-items:start}
+.pass b{font-size:clamp(20px,2.3vw,30px);letter-spacing:-.05em;margin-top:8px}
+.pass small{margin:0 0 20px;font-size:10px;letter-spacing:.32em}
+.pass span{margin:0;font-size:11px;letter-spacing:.14em}
+.pass img{width:63px}
+.pass .qr{width:34%;border-radius:8%;z-index:1}
+.pass:after{background:linear-gradient(115deg,transparent 23%,#72fffc42 36%,#ffffff44 44%,#bb78ff52 50%,transparent 66%) var(--shine,60%) 50% / 230% 100%;mix-blend-mode:screen}
+details{border-bottom:1px solid #ffffff25;padding:23px 0}
+summary{list-style:none;cursor:pointer;font-size:clamp(17px,1.5vw,22px);font-weight:600;display:flex;gap:15px;justify-content:space-between}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:#b4a0ff}
+details[open] summary:after{content:'−'}
+details p{font-size:16px;margin:12px 0}
+#map{height:375px;border-radius:22px;overflow:hidden;isolation:isolate;z-index:0;background:#10152b;border:1px solid #959bff40}
+#map .leaflet-tile-pane{filter:invert(1) hue-rotate(182deg) grayscale(.75) brightness(.92) contrast(.9)}
+#map .leaflet-tile-pane:after{content:'';position:absolute;inset:-2000px;background:#d1b98733;pointer-events:none}
+#map a{display:inline-block}
+.marker{display:grid;place-items:center;background:linear-gradient(115deg,#274dff,#971cff);border:1px solid white;border-radius:50%;box-shadow:0 0 0 10px #8768ff40,0 0 36px #9668ff}
+.marker img{width:35px}
+#walk,#photo{width:100%;height:100%;max-width:none;max-height:none;inset:0;border:0;border-radius:0;padding:0;overflow:hidden;background:#030412f7;overscroll-behavior:none}
+#photo[open]{display:grid;grid-template-rows:1fr 85px;touch-action:pan-y}
+.stage{display:grid;place-items:center;overflow:hidden;padding:44px 2vw 0}
+#photo img{width:min(96vw,calc((100dvh - 135px)*1.64));height:auto;border-radius:8px}
+.controls{display:flex;align-items:center;justify-content:center;gap:22px;white-space:pre}
+.controls span{min-width:175px}
+#prev{transform:rotate(180deg)}
+.close,.escape{z-index:3;top:16px;right:16px;position:absolute;font-size:26px}
+#walk iframe,.door{position:absolute;inset:0;width:100%;height:100%;border:0}
+.door{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;background:#050611 url(neon0.webp) center/100% 100%;transition:transform 1s,opacity .7s;letter-spacing:.22em;text-transform:uppercase;font-size:12px}
+.door img{width:min(175px,35vw);animation:pulse 1s infinite alternate}
+#walk.ready .door{transform:scale(2);opacity:0;pointer-events:none}
+.ready.entered .escape{display:none}
+html:has(#walk[open]),body:has(#walk[open]){overscroll-behavior:none;touch-action:none}
+@media(min-width:981px) and (max-width:1120px){nav{gap:16px}.tools{gap:12px}.bar{font-size:14px}}
+@media(max-width:720px){
+.time{font-size:10px;letter-spacing:.06em;bottom:3.5svh;line-height:21px}
+.time .status:not(:empty){display:block;margin-left:0}
+.atmos i{background-size:120% 127%;background-position:center bottom}
+.pass{padding:7%;max-width:400px}
+.pass b{font-size:6vw}
+.pass span{font-size:10px}
+.pass img{width:50px}
+.pass small{font-size:9px;margin-bottom:15px}
+.controls{gap:12px;font-size:11px}
+#map{height:310px}
+#chat{right:12px;bottom:14px;height:45px;width:45px}
+footer{padding-right:46px;font-size:12px}
+}
+@media(prefers-reduced-motion:reduce){.atmos{translate:none!important}}
